@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agresi Militer Belanda I</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans bg-white text-gray-800">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full bg-white bg-opacity-95 shadow z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <!-- Hamburger Button -->
+                <button id="menu-btn" class="text-3xl text-gray-700 focus:outline-none md:hidden"
+                    aria-label="Toggle menu">
+                    &#9776;
+                </button>
+                <h1 class="text-2xl font-bold text-blue-600">huchu's lab</h1>
+            </div>
+
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#home" class="hover:text-blue-500 transition-colors duration-300">Beranda</a></li>
+                <li><a href="#latar" class="hover:text-blue-500 transition-colors duration-300">Deskripsi</a></li>
+                <li><a href="#latar-belakang" class="hover:text-blue-500 transition-colors duration-300">Latar Belakang</a></li>
+                <li><a href="#jalannya-agresi" class="hover:text-blue-500 transition-colors duration-300">Jalannya Agresi</a></li>
+                <li><a href="#perlawanan" class="hover:text-blue-500 transition-colors duration-300">Perlawanan</a></li>
+                <li><a href="#dampak" class="hover:text-blue-500 transition-colors duration-300">Dampak</a></li>
+                <li><a href="#reaksi-internasional" class="hover:text-blue-500 transition-colors duration-300">Reaksi</a></li>
+                <li><a href="#permasalahan" class="hover:text-blue-500 transition-colors duration-300">Permasalahan</a></li>
+                <li><a href="#akibat" class="hover:text-blue-500 transition-colors duration-300">Akibat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sidebar Menu (Mobile) -->
+    <div id="sidebar-menu"
+        class="fixed top-0 left-0 h-full w-1/2 bg-white shadow-lg z-[60] transform -translate-x-full transition-transform duration-300 ease-in-out md:hidden">
+        <ul class="flex flex-col p-6 space-y-4 text-lg font-medium text-gray-800">
+            <h1 class="text-2xl font-bold text-blue-600">huchu's lab</h1><hr>
+            <li><a href="#home" class="block px-4 py-2 rounded hover:bg-gray-200 transition-colors duration-300">Beranda</a></li>
+            <li><a href="#latar" class="block px-4 py-2 rounded hover:bg-gray-200 transition-colors duration-300">Deskripsi</a></li>
+            <li><a href="#latar-belakang" class="block px-4 py-2 rounded hover:bg-gray-200 transition-colors duration-300">Latar Belakang</a></li>
+            <li><a href="#jalannya-agresi" class="block px-4 py-2 rounded hover:bg-gray-200 transition-colors duration-300">Jalannya Agresi</a></li>
+            <li><a href="#perlawanan" class="block px-4 py-2 rounded hover:bg-gray-200 transition-colors duration-300">Perlawanan</a></li>
+            <li><a href="#dampak" class="block px-4 py-2 rounded hover:bg-gray-200 transition-colors duration-300">Dampak</a></li>
+            <li><a href="#reaksi-internasional" class="block px-4 py-2 rounded hover:bg-gray-200 transition-colors duration-300">Reaksi</a></li>
+            <li><a href="#permasalahan" class="block px-4 py-2 rounded hover:bg-gray-200 transition-colors duration-300">Permasalahan</a></li>
+            <li><a href="#akibat" class="block px-4 py-2 rounded hover:bg-gray-200 transition-colors duration-300">Akibat</a></li>
+        </ul>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay"
+        class="fixed inset-0 bg-black bg-opacity-30 z-40 hidden opacity-0 transition-opacity duration-300 md:hidden">
+    </div>
+
+    <!-- Konten Utama -->
+    <main>
+        <section data-aos="fade-up" id="home"
+            class="scroll-mt-24 relative h-screen flex items-center justify-center text-white pt-20 overflow-hidden">
+            <div class="absolute inset-0">
+                <img src="Agresi-Militer-Belanda-2.jpeg" alt="Hero Background" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+            </div>
+
+            <div data-aos="fade-up" class="relative z-10 text-center">
+                <h2 class="text-4xl md:text-6xl font-bold mb-4">AGRESI MILITER BELANDA I</h2>
+                <p class="text-xl md:text-2xl px-3">Peristiwa penting dalam mempertahankan kemerdekaan Indonesia</p>
+            </div>
+
+            <div class="absolute bottom-0 left-0 right-0 overflow-hidden leading-none">
+                <svg id="wave-full-multi" class="relative block w-full h-48" viewBox="0 0 1440 320"
+                    preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"></svg>
+            </div>
+        </section>
+
+        <section id="latar" class="scroll-mt-12 p-10 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <p data-aos="fade-up" class="text-center">
+                    Agresi Militer Belanda I, yang oleh Belanda disebut sebagai Operatie Product atau Politionele Actie,
+                    merupakan serangan militer berskala besar yang dilancarkan pada 21 Juli 1947 terhadap wilayah
+                    Republik Indonesia. Agresi ini muncul setelah kegagalan implementasi Perjanjian Linggarjati (1946)
+                    yang seharusnya menjadi dasar pengakuan kedaulatan Republik. Belanda menuduh Republik melanggar
+                    perjanjian, sementara Republik menilai Belanda tidak tulus melaksanakan isi kesepakatan.
+                </p>
+            </div>
+        </section>
+
+        <section id="latar-belakang" class="scroll-mt-12 p-10">
+            <div class="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-stretch">
+                <div class="flex flex-col justify-center">
+                    <h3 data-aos="fade-up" class="text-3xl font-semibold mb-6">Latar Belakang dan Motif Agresi</h3>
+                    <hr>
+                    <p data-aos="fade-up" class="text-justify mt-6">
+                        Belanda memiliki tujuan utama merebut kembali wilayah-wilayah ekonomi strategis di Jawa dan
+                        Sumatra. Sektor-sektor seperti perkebunan gula, karet, serta tambang minyak menjadi sasaran
+                        utama, karena sumber daya tersebut penting untuk memulihkan ekonomi Belanda pasca-Perang Dunia
+                        II. Secara politik, Belanda juga ingin mempersempit kekuasaan Republik agar hanya terbatas di
+                        wilayah kecil.
+                        <br><br>
+                        Untuk menutupi kepentingan ini, Belanda menyebut agresi tersebut sebagai “Aksi Polisionil”,
+                        seolah-olah hanya tindakan polisi untuk menegakkan ketertiban. Padahal kenyataannya, skala
+                        operasi menunjukkan penggunaan kekuatan militer penuh.
+                    </p>
+                </div>
+                <div data-aos="fade-left" class="flex hidden md:block">
+                    <img src="Agresi-Militer-Belanda-4.jpeg" alt="Latar Belakang"
+                        class="rounded-lg shadow-lg object-cover w-full" style="max-height: 400px;">
+                </div>
+            </div>
+        </section>
+
+        <section id="jalannya-agresi" class="scroll-mt-12 p-10 bg-gray-100">
+            <div class="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-stretch">
+                <div data-aos="fade-right" class="flex hidden md:block">
+                    <img src="Agresi-Militer-Belanda-3.jpg" alt="Jalannya Agresi"
+                        class="rounded-lg shadow-lg object-cover w-full h-full">
+                </div>
+                <div class="flex flex-col justify-center">
+                    <h3 data-aos="fade-up" class="text-3xl font-semibold mb-6">Jalannya Agresi</h3>
+                    <hr>
+                    <p data-aos="fade-up" class="text-justify mt-6">
+                        Agresi dimulai pada 21 Juli 1947 pukul 00.00 WIB. Pasukan Belanda
+                        bergerak cepat dengan kekuatan besar: 3 divisi dan 3 brigade independen di Jawa, serta 2 brigade
+                        di Sumatra. Mereka menggunakan persenjataan modern termasuk pesawat tempur, artileri berat,
+                        kapal perang, dan kendaraan lapis baja.
+                        <br><br>
+                        Target utama mereka adalah jalur transportasi, lapangan terbang, pelabuhan, dan pusat
+                        perkebunan. Di Jawa Barat, Belanda bergerak dari Batavia ke arah timur hingga merebut wilayah
+                        Subang, Karawang, Cikampek, dan Cirebon. Di Jawa Timur, serangan diarahkan ke Madiun, Kediri,
+                        Malang, dan Mojokerto. Di Sumatra, Belanda merebut Padang, Medan, dan Palembang.
+                        <br><br>
+                        Menurut laporan dari Majalah Daulat Rakjat (1947), sejak malam 20 Juli sudah terjadi penangkapan
+                        besar-besaran terhadap tokoh Republik seperti Dr. A.K. Gani, Mr. Tamzil, Soewirjo, dan Joesoef
+                        Jahja. Di Padang, Walikota Azis Chah terbunuh saat Belanda memasuki kota. Di Malang, Semarang,
+                        dan Mojokerto, terjadi pertempuran sengit yang melibatkan rakyat bersama TNI. Bung Tomo bahkan
+                        membentuk Barisan Berani Mati di Surabaya.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="perlawanan" class="scroll-mt-12 p-10">
+            <div class="container mx-auto px-4">
+                <h3 data-aos="fade-up" class="text-3xl font-semibold mb-6">Perlawanan TNI dan Rakyat</h3>
+                <hr>
+                <p data-aos="fade-up" class="mt-6 text-justify">
+                    Meskipun kalah persenjataan, TNI menerapkan taktik gerilya. Mereka menghancurkan jembatan,
+                    menyerang konvoi musuh, serta memindahkan pasukan ke pedalaman. Strategi ini membuat Belanda
+                    kesulitan menguasai seluruh wilayah secara permanen.
+                    <br><br>
+                    Rakyat sipil ikut serta dalam perjuangan, baik melalui perlawanan fisik maupun bantuan logistik.
+                    Namun, akibat serangan besar-besaran, banyak kota hancur, infrastruktur rusak, dan ribuan rakyat
+                    menjadi korban.
+                </p>
+            </div>
+        </section>
+
+        <section id="dampak" class="scroll-mt-12 p-10 bg-gray-100">
+            <div class="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-stretch">
+                <div class="flex flex-col justify-center">
+                    <h3 data-aos="fade-up" class="text-3xl font-semibold mb-6">Dampak Kemanusiaan</h3>
+                    <hr>
+                    <p data-aos="fade-up" class="text-justify mt-6">
+                        Agresi menimbulkan kerusakan parah pada fasilitas sipil: pelabuhan, jalur kereta api, lapangan
+                        terbang, dan perkebunan. Ribuan warga sipil terbunuh, ditangkap, atau mengungsi. Banyak tokoh
+                        Republik ditahan tanpa proses hukum yang jelas. Hal ini menunjukkan adanya pelanggaran hak asasi
+                        manusia yang serius.
+                    </p>
+                </div>
+                <div data-aos="fade-left" class="flex hidden md:block">
+                    <img src="Agresi-Militer-Belanda-1.jpeg" alt="Dampak Kemanusiaan"
+                        class="rounded-lg shadow-lg object-cover w-full" style="max-height: 200px;">
+                </div>
+            </div>
+        </section>
+
+        <section id="reaksi-internasional" class="scroll-mt-12 p-10">
+            <div class="container mx-auto px-4">
+                <h3 data-aos="fade-up" class="text-3xl font-semibold mb-6">Reaksi Internasional dan PBB</h3>
+                <hr>
+                <p data-aos="fade-up" class="mt-6 text-justify">
+                    Agresi ini segera menarik perhatian dunia internasional. India dan Australia melaporkan kasus
+                    ini ke Dewan Keamanan PBB pada 30 Juli 1947. PBB kemudian mendesak Belanda dan Republik untuk
+                    melakukan gencatan senjata.
+                    <br><br>
+                    Dibentuklah Komisi Tiga Negara (KTN) yang beranggotakan Amerika Serikat, Australia, dan Belgia,
+                    dengan tugas memediasi konflik. Mediasi ini menghasilkan Perjanjian Renville (17 Januari 1948)
+                    yang ditandatangani di atas kapal USS Renville di Jakarta.
+                    <br><br>
+                    Namun, isi perjanjian ini justru mempersempit wilayah Republik, karena diberlakukan Garis Van
+                    Mook yang membatasi area kekuasaan Indonesia hanya pada Jawa Tengah, Yogyakarta, dan sebagian
+                    kecil Sumatra. Republik juga diwajibkan menarik mundur tentaranya ke wilayah tersebut.
+                </p>
+            </div>
+        </section>
+
+        <section id="permasalahan" class="scroll-mt-12 p-10 bg-gray-100">
+            <div class="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-stretch">
+                <div data-aos="fade-right" class="flex hidden md:block">
+                    <img src="Perjanjian-Linggarjati.jpg" alt="Permasalahan Utama"
+                        class="rounded-lg shadow-lg object-cover w-full h-full">
+                </div>
+                <div class="flex flex-col justify-center">
+                    <h3 data-aos="fade-up" class="text-3xl font-semibold mb-6">Permasalahan Utama</h3>
+                    <hr>
+                    <div class="text-justify mt-6">
+                        <ul data-aos="fade-up" class="list-decimal pl-6">
+                            <li>Pelanggaran Linggarjati → Belanda tidak konsisten menjalankan perjanjian, justru
+                                melancarkan
+                                serangan militer.</li>
+                            <li>
+                                Motif Ekonomi → Perebutan perkebunan gula, minyak, dan karet menjadi latar belakang
+                                utama
+                                agresi.</li>
+                            <li>
+                                Narasi Propaganda → Istilah “Aksi Polisionil” dipakai Belanda untuk melegitimasi
+                                agresi.
+                            </li>
+                            <li>
+                                Korban Sipil → Ribuan warga terbunuh, kota-kota hancur, tokoh Republik ditangkap dan
+                                dieksekusi.</li>
+                            <li>
+                                Perlawanan Gerilya → TNI melakukan sabotase, pertempuran lokal, dan gerilya untuk
+                                menghadapi
+                                kekuatan yang jauh lebih besar.</li>
+                            <li>
+                                Blokade Ekonomi → Belanda memberlakukan blokade laut dan darat, memperparah penderitaan
+                                rakyat.</li>
+                            <li>
+                                Keterlibatan Internasional → PBB turun tangan dengan KTN dan Perjanjian Renville, tetapi
+                                hasilnya merugikan Republik.</li>
+                            <li>
+                                Kemenangan Taktis, Kekalahan Politik → Belanda menang militer, tetapi dikucilkan secara
+                                internasional.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="akibat" class="scroll-mt-12 p-10">
+            <div class="container mx-auto px-4">
+                <h3 data-aos="fade-up" class="text-3xl font-semibold mb-6">Akibat Jangka Panjang</h3>
+                <hr>
+
+                <p data-aos="fade-up" class="my-6 text-justify">
+                    Agresi Militer Belanda I memperlihatkan bahwa Belanda belum siap melepas Indonesia. Namun, tindakan
+                    ini justru memperkuat posisi diplomasi Republik di mata dunia. Meski wilayahnya makin sempit akibat
+                    Renville, simpati internasional terhadap Indonesia meningkat, yang kelak mempercepat pengakuan
+                    kedaulatan pada tahun 1949.
+                </p><br><br><br><br>
+                <p class="text-center">---</p><br>
+                <div class="flex justify-between items-center text-sm text-gray-600 text-center italic">
+                    <span>Ditulis oleh: <br> Desvita Ayu Anjani,<br> Muhammad Ilham</span>
+                    <span>30 September <br> 2025</span>
+                    <span>Guru pembimbing: <br> Junnatun <br> Maisaroh, S.Pd.</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <hr>
+
+    <section id="sumber" class="scroll-mt-12 p-10">
+        <div class="container mx-auto px-4">
+            <h3 data-aos="fade-up" class="text-3xl font-semibold mb-6 text-center">Sumber Referensi</h3>
+            <hr class="mb-10 border-gray-300" />
+
+            <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Sumber 1: Wikipedia -->
+                <a data-aos="fade-up" href="https://id.m.wikipedia.org/wiki/Agresi_Militer_Belanda_I">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-md transition-shadow duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="bg-gray-300 text-white p-2 rounded-full">
+                            <img src="Wikipedia.png" alt="Wikipedia Logo" class="w-6 h-6 object-contain" />
+                        </div>
+                        <h4 class="text-lg font-semibold">Wikipedia</h4>
+                    </div>
+                    <p class="text-gray-700 text-justify text-sm">
+                        Dasar umum: nama operasi (Operatie Product), tanggal 21 Juli 1947, jumlah divisi/brigade, tujuan
+                        ekonomi (gula, minyak, karet), jalannya operasi di Jawa & Sumatra, blokade ekonomi, Garis Van
+                        Mook, hingga Perjanjian Renville.
+                    </p>
+                </div>
+                </a>
+
+                <!-- Sumber 2: MPN / Komdigi -->
+                <a data-aos="fade-up" href="https://mpn.komdigi.go.id/index.php/2025/07/22/agresi-militer-belanda-i-dalam-majalah-daulat-rakjat-tahun-1947/">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-md transition-shadow duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="bg-white text-white p-2 rounded-full">
+                            <img src="Komidigi.png" alt="Wikipedia Logo" class="w-6 h-6 object-contain" />
+                        </div>
+                        <h4 class="text-lg font-semibold">MPN/Komdigi (Daulat Rakjat 1947)</h4>
+                    </div>
+                    <p class="text-gray-700 text-justify text-sm">
+                        Detail peristiwa di lapangan: penangkapan tokoh-tokoh (A.K. Gani, Soewirjo, dll.), pembunuhan
+                        Walikota Padang Azis Chah, serangan ke Malang, Mojokerto, Semarang, perlawanan rakyat (Barisan
+                        Berani Mati Bung Tomo), hingga propaganda Belanda lewat istilah politionele actie.
+                    </p>
+                </div>
+                </a>
+
+                <!-- Sumber 3: Detik -->
+                <a data-aos="fade-up" href="https://www.detik.com/edu/detikpedia/d-6968035/kronologi-agresi-militer-belanda-i-awal-mula-hingga-keterlibatan-pbb">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-md transition-shadow duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="bg-graay-300 text-white p-2 rounded-full">
+                            <img src="Detik.png" alt="Wikipedia Logo" class="w-6 h-6 object-contain" />
+                        </div>
+                        <h4 class="text-lg font-semibold">Detik (Edu/Detikpedia)</h4>
+                    </div>
+                    <p class="text-gray-700 text-justify text-sm">
+                        Kronologi: serangan dimulai 21 Juli pukul 00.00 WIB, keterlibatan India & Australia di PBB,
+                        pembentukan Komisi Tiga Negara, perundingan di kapal USS Renville, dampak diplomatik
+                        internasional.
+                    </p>
+                </div>
+                </a>
+
+                <!-- Sumber 4: INCA -->
+                <a data-aos="fade-up" href="https://inca.ac.id/agresi-militer-belanda-i/">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-md transition-shadow duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="bg-white text-white p-2 rounded-full">
+                            <img src="INCA.png" alt="Wikipedia Logo" class="w-6 h-6 object-contain" />
+                        </div>
+                        <h4 class="text-lg font-semibold">INCA</h4>
+                    </div>
+                    <p class="text-gray-700 text-justify text-sm">
+                        Penjelasan latar belakang, jalannya agresi, dampak kemanusiaan, kerusakan infrastruktur, korban
+                        sipil, serta ringkasan akibat politik-ekonomi.
+                    </p>
+                </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-6">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Website Sejarah. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- Tombol Back to Top -->
+    <button id="back-to-top"
+        class="fixed bottom-6 right-6 bg-gradient-to-r from-blue-600 to-indigo-600 text-white p-4 rounded-full shadow-lg hover:scale-110 hover:from-indigo-600 hover:to-blue-600 transition-transform duration-300 z-50">
+        <!-- Ikon Panah -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

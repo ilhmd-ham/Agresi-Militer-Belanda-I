@@ -1,0 +1,40 @@
+* {
+    font-family: 'Georgia', serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    overflow-x: hidden;
+
+}
+
+#overlay {
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    transition: opacity 0.3s ease;
+}
+
+#sidebar-menu {
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+/* 
+[data-aos] {
+    max-width: 100%;
+} */
+
+#back-to-top {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+}
+
+#back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
